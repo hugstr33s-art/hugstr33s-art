@@ -11,7 +11,7 @@ Zero-training, zero-GPU, deterministic pure-math coupled-clock instruments for t
 | **[chronostic-astrarium-v4](https://github.com/hugstr33s-art/chronostic-astrarium-v4)** | `v4.0.0rc1` (**Current Flagship**) | **Chronostic Astrarium v4 — Helic Edition** (`4,032` coupled live clocks, `helic-field-2`, Linux x86_64 CPU, offline viewers `Open Ring.html` & `Field readings.html`, `143/143` SHA-256 verified). |
 | **[chronostic-astrarium-v2](https://github.com/hugstr33s-art/chronostic-astrarium-v2)** | `v2.3.0` (Core Building Block) | **7-Sphere Hepta-Sphere** (`84` clocks) — sealed compiled native binaries for **Linux (py311 `.so`)** and **Windows (py312 `.pyd`)**. Used unmodified inside v4 Helic. |
 | **[watchmaker-time-irreversibility](https://github.com/hugstr33s-art/watchmaker-time-irreversibility)** | `v9.2.0` (Open-Source Core) | Pure-Python **Watchmaker v9.2** engine (8 Faces + 12 Pure-Math Pillars, `SpNR12`). Zenodo Concept DOI: `10.5281/zenodo.25155760`. |
-| **[guardian-angel](https://github.com/hugstr33s-art/guardian-angel)** | `v1.1.0` | Hierarchical biomedical research suite (`Astrarium v2.3` + `v4-helic` & `12+1` `9,072`-clock binder). *Research prototypes only — not a clinical device.* |
+| **[guardian-angel](https://github.com/hugstr33s-art/guardian-angel)** | `v1.2.0` | Hierarchical biomedical research suite (`Astrarium v2.3` + `v4-helic` & `12+1` `9,072`-clock binder). *Research prototypes only — not a clinical device.* |
 
 ## Cross-Domain Physics & Mathematics Audits (v4 Helic + Watchmaker v9.2)
 
