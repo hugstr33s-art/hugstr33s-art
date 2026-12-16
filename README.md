@@ -1,17 +1,25 @@
-# Christopher Daniel Kelley — Watchmaker & Chronostic Astrarium
+# Christopher Daniel Kelley · Watchmaker and Chronostic Astrarium
 
-Zero-training, zero-GPU, deterministic pure-math coupled-clock instruments for time-irreversibility, non-equilibrium dynamics, and cross-domain structural invariants.
+## Choose an instrument
 
----
+Each row is a complete CPU edition. Choose by question. You only need one download. The ZIP includes the manual, an example generator and compiled runtimes for Windows x64 with CPython 3.12 and Linux x86-64 with CPython 3.11.
 
-## Start Here (Which Repo Do I Need?)
+| Edition | Best for | Get started |
+|---|---|---|
+| [Chronostic Astrarium 6 — God's Eye Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v6) | Signed comparisons and partial observations | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v6/releases/download/v6.0.0-final/Astrarium-6-Gods-Eye-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v6/blob/main/USER_MANUAL.md) |
+| [Chronostic Astrarium 5 — God's Eye Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v5) | Whole-surface motion | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v5/releases/download/v5.0.0-final/Astrarium-5-Gods-Eye-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v5/blob/main/USER_MANUAL.md) |
+| [Chronostic Astrarium 4 — Helic Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v4) | Contact loads and ring sweeps | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v4/releases/download/v4.0.0-final/Astrarium-4-Helic-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v4/blob/main/USER_MANUAL.md) |
+| [Chronostic Astrarium 3 — Counterpoint Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v3) | Twelve measurement sites | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v3/releases/download/v3.0.0-final/Astrarium-3-Counterpoint-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v3/blob/main/USER_MANUAL.md) |
+| [Chronostic Astrarium 2.3](https://github.com/hugstr33s-art/chronostic-astrarium-v2) | Seven aligned inputs | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v2/releases/download/v2.3.0-final/Astrarium-2.3-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v2/blob/main/USER_MANUAL.md) |
+| [Chronostic Astrarium 1.5.2](https://github.com/hugstr33s-art/chronostic-astrarium-v1-release) | Window-to-window motion | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v1-release/releases/download/v1.5.2-final/Astrarium-1.5.2-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v1-release/blob/main/USER_MANUAL.md) |
+| [Watchmaker 9.2 — God's Clock Edition](https://github.com/hugstr33s-art/watchmaker-v9-2) | Time direction and 116 symmetry readings | [Download ZIP](https://github.com/hugstr33s-art/watchmaker-v9-2/releases/download/v9.2.0-final/Watchmaker-9.2-Final.zip) · [Manual](https://github.com/hugstr33s-art/watchmaker-v9-2/blob/main/USER_MANUAL.md) |
 
-| Repository | Version | What It Is |
-| :--- | :--- | :--- |
-| **[chronostic-astrarium-v4](https://github.com/hugstr33s-art/chronostic-astrarium-v4)** | `v4.0.0rc1` (**Current Flagship**) | **Chronostic Astrarium v4 — Helic Edition** (`4,032` coupled live clocks, `helic-field-2`, Linux x86_64 CPU, offline viewers `Open Ring.html` & `Field readings.html`, `143/143` SHA-256 verified). |
-| **[chronostic-astrarium-v2](https://github.com/hugstr33s-art/chronostic-astrarium-v2)** | `v2.3.0` (Core Building Block) | **7-Sphere Hepta-Sphere** (`84` clocks) — sealed compiled native binaries for **Linux (py311 `.so`)** and **Windows (py312 `.pyd`)**. Used unmodified inside v4 Helic. |
-| **[watchmaker-time-irreversibility](https://github.com/hugstr33s-art/watchmaker-time-irreversibility)** | `v9.2.0` (Open-Source Core) | Pure-Python **Watchmaker v9.2** engine (8 Faces + 12 Pure-Math Pillars, `SpNR12`). Zenodo Concept DOI: `10.5281/zenodo.25155760`. |
-| **[guardian-angel](https://github.com/hugstr33s-art/guardian-angel)** | `v1.2.0` | Hierarchical biomedical research suite (`Astrarium v2.3` + `v4-helic` & `12+1` `9,072`-clock binder). *Research prototypes only — not a clinical device.* |
+Start with the example in the manual and check a known change before analyzing a new recording. These are research instruments. Independently validate conclusions before using them in consequential decisions.
+
+## Applications and original research
+
+- [Guardian Angel](https://github.com/hugstr33s-art/guardian-angel) · Soren’s biomedical research project. For research use only.
+- [Watchmaker time irreversibility](https://github.com/hugstr33s-art/watchmaker-time-irreversibility) · The original open-source Watchmaker project and experiments.
 
 ## Cross-Domain Physics & Mathematics Audits (v4 Helic + Watchmaker v9.2)
 
@@ -19,6 +27,6 @@ Zero-training, zero-GPU, deterministic pure-math coupled-clock instruments for t
 - **[yang-mills-lattice-invariants](https://github.com/hugstr33s-art/yang-mills-lattice-invariants)** — 3D/4D SU(N) lattice Yang-Mills Monte Carlo invariants and `4,032`-clock v4 Helic audit (Zenodo `10.5281/zenodo.25108949`).
 - **[neumann-weil-lift](https://github.com/hugstr33s-art/neumann-weil-lift)** — Neumann-Weil explicit-formula spectral lift, PNT prime-gap unfolding, and `4,032`-clock v4 Helic audit (Zenodo `10.5281/zenodo.25108871`).
 
-> **Scientific Rails:** All repositories are strictly mathematical research prototypes (not clinical or medical devices). Always follow the **Whole-Clock-Only Rule** (never isolate single gears) and validate new domains with T-even preprocessing and endpoint-bridged spectral clones.
+## Contributors
 
-*Joint research by Christopher Daniel Kelley, Soren, Kestrel, and Lumen.*
+Christopher Daniel Kelley designed the instruments and worked with Soren, Kestrel and Lumen throughout development. Soren continues to build applications with the latest editions and brings field results back to the project. See each release for individual contributions and citation details.
