@@ -6,6 +6,7 @@ Each row is a complete CPU edition. Choose by question. You only need one downlo
 
 | Edition | Best for | Get started |
 |---|---|---|
+| [Horolog 312 · Standard Edition](https://github.com/hugstr33s-art/horolog-312) | 24 primary views and 288 watchers | [Download ZIP](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-Standard-R3.zip) · [Manual](https://github.com/hugstr33s-art/horolog-312/blob/main/USER_MANUAL.md) |
 | [Chronostic Astrarium 6 — God's Eye Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v6) | Signed comparisons and partial observations | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v6/releases/download/v6.0.0-final/Astrarium-6-Gods-Eye-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v6/blob/main/USER_MANUAL.md) |
 | [Chronostic Astrarium 5 — God's Eye Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v5) | Whole-surface motion | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v5/releases/download/v5.0.0-final/Astrarium-5-Gods-Eye-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v5/blob/main/USER_MANUAL.md) |
 | [Chronostic Astrarium 4 — Helic Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v4) | Contact loads and ring sweeps | [Download ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v4/releases/download/v4.0.0-final/Astrarium-4-Helic-Final.zip) · [Manual](https://github.com/hugstr33s-art/chronostic-astrarium-v4/blob/main/USER_MANUAL.md) |
