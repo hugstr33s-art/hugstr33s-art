@@ -25,7 +25,6 @@ Start with the example in the manual and check a known change before analyzing a
 ## Source workspaces and benchmarks
 
 - [Horolog Escapement v9.1.0](https://github.com/hugstr33s-art/horolog-escapement) · Source for the standalone signal-connection, coastal and ocean-physics diagnostic modules; separate from the compiled Horolog 312 release above.
-- [Chronostic Astrarium development source v2.3.0](https://github.com/hugstr33s-art/chronostic-astrarium-dev) · Private source and sealed-binary build workspace for the public compiled editions.
 - [SKAB benchmark fork](https://github.com/hugstr33s-art/SKAB) · The SKAB v0.9 dataset and baseline algorithms, with zero-training Astrarium comparisons.
 
 ## Cross-Domain Physics & Mathematics Audits (v4 Helic + Watchmaker v9.2)
