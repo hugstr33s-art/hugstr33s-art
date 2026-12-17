@@ -22,6 +22,12 @@ Start with the example in the manual and check a known change before analyzing a
 - [Guardian Angel](https://github.com/hugstr33s-art/guardian-angel) · Soren’s biomedical research project. For research use only.
 - [Watchmaker time irreversibility](https://github.com/hugstr33s-art/watchmaker-time-irreversibility) · The original open-source Watchmaker project and experiments.
 
+## Source workspaces and benchmarks
+
+- [Horolog Escapement v9.1.0](https://github.com/hugstr33s-art/horolog-escapement) · Source for the standalone signal-connection, coastal and ocean-physics diagnostic modules; separate from the compiled Horolog 312 release above.
+- [Chronostic Astrarium development source v2.3.0](https://github.com/hugstr33s-art/chronostic-astrarium-dev) · Private source and sealed-binary build workspace for the public compiled editions.
+- [SKAB benchmark fork](https://github.com/hugstr33s-art/SKAB) · The SKAB v0.9 dataset and baseline algorithms, with zero-training Astrarium comparisons.
+
 ## Cross-Domain Physics & Mathematics Audits (v4 Helic + Watchmaker v9.2)
 
 - **[turbulence-cascade-invariants](https://github.com/hugstr33s-art/turbulence-cascade-invariants)** — 3D/4D/5D Navier-Stokes cascade invariants, `GI-Vreman-SVS-Boost`, and `4,032`-clock v4 Helic SGS audit (Zenodo `10.5281/zenodo.25108947`).
